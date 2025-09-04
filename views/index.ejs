@@ -1,0 +1,45 @@
+<%- include('partials/header.ejs', { title: 'Inicio' }) %>
+    <section class="container my-5">
+        <div class="p-5 text-center bg-light rounded-3">
+            <h1 class="display-4">¡Hola! Soy tu nombre</h1>
+            <p class="lead">Bienvenido a mi portafolio profesional. Soy un desarrollador con pasión por la tecnología y la creación de soluciones.</p>
+        </div>
+    </section>
+
+    <!-- Sección de "Sobre Mí" -->
+    <section class="container my-5">
+        <h2 class="text-center mb-4">Sobre Mí</h2>
+        <div class="row">
+            <div class="col-md-8 mx-auto">
+                <p>Soy un desarrollador de software con X años de experiencia en el diseño y la implementación de soluciones web. Mi enfoque principal es el desarrollo full-stack, con un fuerte dominio en tecnologías como Node.js, Express, React y bases de datos NoSQL.</p>
+                <p>Busco constantemente aprender nuevas tecnologías y aplicar mis habilidades para resolver problemas complejos y crear aplicaciones eficientes y escalables. Mi objetivo es contribuir al éxito de proyectos innovadores y colaborar en equipos dinámicos y creativos.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Sección de "Proyectos Destacados" -->
+    <section class="container my-5">
+        <h2 class="text-center mb-4">Proyectos Destacados</h2>
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Proyecto 1: E-commerce Dinámico</h5>
+                        <p class="card-text">Desarrollo de una plataforma de comercio electrónico con carrito de compras, gestión de usuarios y un panel de administración para productos y pedidos. Tecnologías: Node.js, Express, MongoDB.</p>
+                        <a href="/proyectos" class="btn btn-primary">Ver Detalles</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Proyecto 2: Sistema de Gestión de Tareas</h5>
+                        <p class="card-text">Aplicación web para la organización de tareas en equipos, con funcionalidades de asignación, seguimiento de progreso y notificaciones. Tecnologías: React, Redux, Firebase.</p>
+                        <a href="/proyectos" class="btn btn-primary">Ver Detalles</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<%- include('partials/footer.ejs') %>

@@ -1,0 +1,25 @@
+<%- include('partials/header.ejs', { title: 'Contáctame' }) %>
+    <section class="container mt-5">
+        <h2>Contáctame</h2>
+        <form action="/contactame" method="POST" class="row g-3">
+            <div class="col-md-6">
+                <label for="nombre" class="form-label">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" class="form-control" required>
+            </div>
+
+            <div class="col-md-6">
+                <label for="email" class="form-label">Email:</label>
+                <input type="email" id="email" name="email" class="form-control" required>
+            </div>
+
+            <div class="col-12">
+                <label for="mensaje" class="form-label">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="6" class="form-control" required></textarea>
+            </div>
+
+            <div class="col-12">
+                <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+            </div>
+        </form>
+    </section>
+<%- include('partials/footer.ejs') %>
